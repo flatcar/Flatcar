@@ -13,7 +13,7 @@ on:
           Custom end date for metrics generation in YYYY-MM-DD format.
         required: true
   # Run on every 22nd of the month. This guarantees that this action runs
-  # before the Dev Sync (every 4th Thursday of the month in the afternoon).
+  # before the Dev Sync (every 4th Thursday of the month).
   schedule:
     - cron: '0 0 22 * *'
 
