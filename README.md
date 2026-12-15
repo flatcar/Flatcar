@@ -102,7 +102,7 @@ Come say hi! Check our [Google Calendar](https://calendar.google.com/calendar/u/
 
 |            |                                                                                                                                      |
 | ---------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| **When**   | 2nd Thursday of every month at 2:30pm UTC (double check the calndar)                                                                   |
+| **When**   | 2nd Thursday of every month at 2:30pm UTC (double check the calendar)                                                                   |
 | **Where**  | [meet.flatcar.org/OfficeHours](https://meet.flatcar.org/OfficeHours) (all you need is a browser, no installations/accounts required) |
 | **Agenda** | [Office Hours Discussions](https://github.com/flatcar/Flatcar/discussions/categories/flatcar-office-hours)                           |
 
