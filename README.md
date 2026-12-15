@@ -96,13 +96,13 @@ We're a friendly bunch and always excited to chat! Here's where you can find us:
 
 ### Community Meetings
 
-Come say hi! Check our [Google Calendar](https://calendar.google.com/calendar/u/0/embed?src=c_ii991mqrpta9en8o7ofd4v19g4@group.calendar.google.com) ([iCal](https://calendar.google.com/calendar/ical/c_ii991mqrpta9en8o7ofd4v19g4%40group.calendar.google.com/public/basic.ics)) for all meeting times.
+Come say hi! Check our [Google Calendar](https://calendar.google.com/calendar/u/0/embed?src=c_ii991mqrpta9en8o7ofd4v19g4@group.calendar.google.com) ([iCal](https://calendar.google.com/calendar/ical/c_ii991mqrpta9en8o7ofd4v19g4%40group.calendar.google.com/public/basic.ics)) for all meeting times. Office Hours and Developer Syncs are also listed on the [CNCF's LFX calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/flatcar). We meet on Jitsi, so please join at [meet.flatcar.org/OfficeHours](https://meet.flatcar.org/OfficeHours) and not through the Zoom link on LFX.
 
 #### Office Hours
 
 |            |                                                                                                                                      |
 | ---------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| **When**   | 2nd Thursday of every month at 2:30pm UTC (if there are five Thursdays in the month, the meeting will take place on the 3rd Thursday, double check calendar)                                                                   |
+| **When**   | 2nd Thursday of every month at 2:30pm UTC (double check the calendar)                                                                   |
 | **Where**  | [meet.flatcar.org/OfficeHours](https://meet.flatcar.org/OfficeHours) (all you need is a browser, no installations/accounts required) |
 | **Agenda** | [Office Hours Discussions](https://github.com/flatcar/Flatcar/discussions/categories/flatcar-office-hours)                           |
 
