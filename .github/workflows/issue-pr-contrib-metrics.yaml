@@ -138,7 +138,7 @@ jobs:
         uses: github-community-projects/issue-metrics@v2
         env:
             GH_TOKEN: ${{ secrets.GH_ACTION_METRICS_ORG_READ }}
-            SEARCH_QUERY: 'org:flatcar is:issue is:open'
+            SEARCH_QUERY: 'org:flatcar is:issue -repo:flatcar/security-triage is:open'
             # "time to answer" only supported for discussions
             HIDE_TIME_TO_ANSWER: true
             # This metric measures items that are still open
@@ -154,7 +154,7 @@ jobs:
         uses: github-community-projects/issue-metrics@v2
         env:
             GH_TOKEN: ${{ secrets.GH_ACTION_METRICS_ORG_READ }}
-            SEARCH_QUERY: 'org:flatcar is:issue created:${{ env.START_DATE }}..${{ env.END_DATE }}'
+            SEARCH_QUERY: 'org:flatcar is:issue -repo:flatcar/security-triage created:${{ env.START_DATE }}..${{ env.END_DATE }}'
             # "time to answer" only supported for discussions
             HIDE_TIME_TO_ANSWER: true
             IGNORE_USERS: "flatcar-infra,github-actions[bot],dependabot[bot]"
@@ -168,7 +168,7 @@ jobs:
         uses: github-community-projects/issue-metrics@v2
         env:
             GH_TOKEN: ${{ secrets.GH_ACTION_METRICS_ORG_READ }}
-            SEARCH_QUERY: 'org:flatcar is:issue closed:${{ env.START_DATE }}..${{ env.END_DATE }}'
+            SEARCH_QUERY: 'org:flatcar is:issue -repo:flatcar/security-triage closed:${{ env.START_DATE }}..${{ env.END_DATE }}'
             # "time to answer" only supported for discussions
             HIDE_TIME_TO_ANSWER: true
             IGNORE_USERS: "flatcar-infra,github-actions[bot],dependabot[bot]"
